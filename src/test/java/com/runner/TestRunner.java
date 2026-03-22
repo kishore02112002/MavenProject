@@ -11,6 +11,7 @@ public class TestRunner extends BaseClass {
 		PageObjectManager.getPageObjectManager().getLoginPage().getloginPage();
 		PageObjectManager.getPageObjectManager().getProductPage().getProductPage();
 		PageObjectManager.getPageObjectManager().getCartPage().getCartPagePOM();
+		//project done
 	}
 	
 	
